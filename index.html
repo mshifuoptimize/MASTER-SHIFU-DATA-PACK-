@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#05080f">
+<title>M-SHIFU | Paid Download</title>
+<style>
+:root{--bg:#05080f;--panel:#0d1422;--blue:#39a9ff;--white:#f5f9ff;--muted:#9baec3;--line:#1d3148}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#12365b 0%,#080f1b 42%,var(--bg) 75%);color:var(--white);font-family:Arial,Helvetica,sans-serif;display:flex;justify-content:center;padding:28px 15px}
+.wrap{width:100%;max-width:510px}
+header{text-align:center;margin:12px 0 24px}
+.logo{width:76px;height:76px;border:1px solid #318bd0;border-radius:22px;display:grid;place-items:center;margin:0 auto 14px;background:linear-gradient(145deg,#102e4c,#080d17);box-shadow:0 0 28px #168be544;font-weight:900;font-size:24px;color:var(--blue)}
+h1{font-size:29px;letter-spacing:2px;margin:0}
+.tag{color:var(--muted);font-size:12px;letter-spacing:3px;margin-top:8px}
+.card{background:linear-gradient(160deg,#101c2d,#090f19);border:1px solid var(--line);border-radius:18px;padding:23px;margin:15px 0;box-shadow:0 15px 40px #0006}
+h2{font-size:17px;margin:0 0 18px}
+label{display:block;color:#c5d6e8;font-size:12px;margin:13px 0 7px}
+input,textarea{width:100%;border:1px solid #263e59;border-radius:10px;background:#070d16;color:white;padding:13px;font-size:15px;outline:none}
+input:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #39a9ff20}
+button,.download{width:100%;border:0;border-radius:10px;padding:14px 16px;background:linear-gradient(90deg,#1688df,#46b8ff);color:#001321;font-weight:800;font-size:14px;cursor:pointer;text-align:center;text-decoration:none;display:block;margin-top:17px}
+button:active,.download:active{transform:scale(.99)}
+.error{color:#ff7b7b;font-size:12px;min-height:16px;margin-top:10px}
+.hidden{display:none!important}
+.progress-track{height:9px;background:#1b2b3c;border-radius:20px;overflow:hidden;margin-top:14px}
+.progress-bar{height:100%;width:0;background:linear-gradient(90deg,#16b85c,#61f59a);border-radius:20px;transition:width .08s linear}
+.progress-label{display:flex;justify-content:space-between;color:#b7c8d9;font-size:12px;margin-top:9px}
+.success{color:#63e99a;text-align:center;font-size:13px;margin-top:12px}
+.pack{border:1px solid #203b56;border-radius:13px;padding:16px;margin-top:13px;background:#0a1421}
+.pack h3{font-size:14px;margin:0 0 5px}
+.pack p{font-size:12px;color:var(--muted);margin:0}
+.download{margin-top:13px}
+.secondary{background:#14273a;color:#dff2ff;border:1px solid #2b5478}
+textarea{min-height:100px;resize:vertical}
+.note{font-size:11px;color:#8297ad;line-height:1.5;text-align:center;margin:20px 5px}
+footer{text-align:center;color:#6f849a;font-size:11px;margin:25px 0 8px;letter-spacing:1px}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header>
+  <div class="logo">MS</div>
+  <h1>M-SHIFU</h1>
+  <div class="tag">PAID OPTIMIZATION PACK</div>
+</header>
+
+<section class="card" id="loginCard">
+  <h2>🔐 MEMBER LOGIN</h2>
+  <label for="username">USERNAME</label>
+  <input id="username" autocomplete="username" placeholder="Enter your username">
+  <label for="password">PASSWORD</label>
+  <input id="password" type="password" autocomplete="current-password" placeholder="Enter your password">
+  <button id="loginBtn" type="button">LOGIN & CONTINUE</button>
+  <div class="error" id="error" aria-live="polite"></div>
+  <div id="loading" class="hidden">
+    <div class="progress-track"><div class="progress-bar" id="bar"></div></div>
+    <div class="progress-label"><span>VERIFYING ACCESS</span><strong id="percent">0%</strong></div>
+    <div class="success">Please wait…</div>
+  </div>
+</section>
+
+<section class="card hidden" id="downloads">
+  <h2>✓ ACCESS GRANTED</h2>
+  <p style="color:#a9bed2;font-size:13px;margin-top:-8px">Your M-SHIFU downloads are ready.</p>
+  <div class="pack">
+    <h3>🎯 M-SHIFU AIM LEGIT</h3>
+    <p>Paid pack download</p>
+    <a class="download" href="https://www.mediafire.com/file/h8osprjur386fm7/𝗠-𝗦𝗵𝗶𝗳𝘂+𝗔𝗶𝗺+𝗟𝗲𝗴𝗶𝘁+🎯📝.7z/file" target="_blank" rel="noopener">DOWNLOAD AIM LEGIT</a>
+  </div>
+  <div class="pack">
+    <h3>🖱️ M-SHIFU DATA REG PACK</h3>
+    <p>Paid pack download</p>
+    <a class="download" href="https://www.mediafire.com/file/387wlsszsrcqja6/𝗠-𝗦𝗵𝗶𝗳𝘂+𝗗𝗮𝘁𝗮+𝗥𝗲𝗴+𝗽𝗮𝗰𝗸+🖱️🛠️.7z/file" target="_blank" rel="noopener">DOWNLOAD DATA REG</a>
+  </div>
+</section>
+
+<section class="card hidden" id="feedbackCard">
+  <h2>💬 CUSTOMER FEEDBACK</h2>
+  <label for="customerName">YOUR NAME</label>
+  <input id="customerName" maxlength="60" placeholder="Enter your name">
+  <label for="feedbackText">YOUR FEEDBACK</label>
+  <textarea id="feedbackText" maxlength="1000" placeholder="Write your feedback here..."></textarea>
+  <button type="button" id="feedbackBtn">COPY FEEDBACK</button>
+  <div class="success" id="feedbackStatus" aria-live="polite"></div>
+  <p class="note">After copying, you can send your feedback to the M-SHIFU admin. This demo form does not automatically send or store feedback online.</p>
+</section>
+<p class="note">M-SHIFU • Authorized customers only<br>Keep your login details private.</p>
+<footer>© M-SHIFU OPTIMIZATION</footer>
+</main>
+<script>
+const USER = "MASTERSHIFU";
+const PASS = "MSHIFUDATAPACK";
+const loginBtn = document.getElementById("loginBtn");
+loginBtn.addEventListener("click", () => {
+  const u = document.getElementById("username").value.trim();
+  const p = document.getElementById("password").value;
+  const error = document.getElementById("error");
+  error.textContent = "";
+  if (u !== USER || p !== PASS) {
+    error.textContent = "Incorrect username or password. Please try again.";
+    return;
+  }
+  loginBtn.disabled = true;
+  document.getElementById("loading").classList.remove("hidden");
+  let value = 0;
+  const bar = document.getElementById("bar");
+  const percent = document.getElementById("percent");
+  const timer = setInterval(() => {
+    value = Math.min(100, value + 2);
+    bar.style.width = value + "%";
+    percent.textContent = value + "%";
+    if (value >= 100) {
+      clearInterval(timer);
+      document.getElementById("loginCard").classList.add("hidden");
+      document.getElementById("downloads").classList.remove("hidden");
+      document.getElementById("feedbackCard").classList.remove("hidden");
+    }
+  }, 35);
+});
+document.getElementById("feedbackBtn").addEventListener("click", async () => {
+  const name = document.getElementById("customerName").value.trim();
+  const feedback = document.getElementById("feedbackText").value.trim();
+  const status = document.getElementById("feedbackStatus");
+  if (!name || !feedback) {
+    status.textContent = "Please enter your name and feedback.";
+    return;
+  }
+  const content = "M-SHIFU CUSTOMER FEEDBACK\nName: " + name + "\nFeedback: " + feedback;
+  try {
+    await navigator.clipboard.writeText(content);
+    status.textContent = "Feedback copied! Send it to the admin.";
+  } catch {
+    status.textContent = content;
+  }
+});
+document.getElementById("password").addEventListener("keydown", e => {
+  if (e.key === "Enter") loginBtn.click();
+});
+</script>
+</body>
+</html>
